@@ -2,7 +2,7 @@
 - Make `threshold` to be configurable on global level, page level and component level ([#21](https://github.com/arguseyes/argus-eyes/issues/21))
 - Configurable PhantomJS timeout ([#20](https://github.com/arguseyes/argus-eyes/issues/20))
 - Refactoring: Use [JSON Schema](http://json-schema.org/) for config validation
-- Rewrite to the ES2015 features that are implemented in Node.js v4, see [node.green](http://node.green/)
+- Refactoring: Rewrite to the ES2015 features that are implemented in Node.js v4, see [node.green](http://node.green/)
 
 # 0.7.0
 - Add HTML reporting ([#9](https://github.com/arguseyes/argus-eyes/issues/9))
